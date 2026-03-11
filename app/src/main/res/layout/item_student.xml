@@ -1,0 +1,24 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:gravity="center_vertical">
+
+    <ImageView android:id="@+id/imgAvatar"
+        android:layout_width="50dp" android:layout_height="50dp"
+        android:src="@mipmap/ic_launcher_round" />
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical" android:layout_marginLeft="10dp">
+        <TextView android:id="@+id/txtIdName" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textStyle="bold" android:text="ID - Tên"/>
+        <TextView android:id="@+id/txtSubInfo" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="SĐT - Ngày sinh - Lớp"/>
+    </LinearLayout>
+
+    <ImageButton android:id="@+id/btnEdit" android:layout_width="40dp" android:layout_height="40dp"
+        android:src="@android:drawable/ic_menu_edit" android:background="#00000000"/>
+    <ImageButton android:id="@+id/btnDelete" android:layout_width="40dp" android:layout_height="40dp"
+        android:src="@android:drawable/ic_menu_delete" android:background="#00000000"/>
+</LinearLayout>
